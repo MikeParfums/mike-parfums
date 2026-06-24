@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "nombre": "Hawas",
+    "categoria": "Arabe",
+    "precio": "$950",
+    "descripcion": "Fragancia fresca y versátil con notas de bergamota y almizcle.",
+    "imagen": "imagenes/hawas.jpeg",
+    "masVendido": true
+  },
+  {
+    "id": 2,
+    "nombre": "Sauvage",
+    "categoria": "Hombre",
+    "precio": "$1,250",
+    "descripcion": "Fresco amaderado, elegancia masculina atemporal.",
+    "imagen": "imagenes/sauvage.jpeg",
+    "masVendido": true
+  },
+  {
+    "id": 3,
+    "nombre": "Hawas Diva",
+    "categoria": "Mujer",
+    "precio": "$1,580",
+    "descripcion": "Floral oriental con un toque vibrante y femenino.",
+    "imagen": "imagenes/hawas-diva.jpeg",
+    "masVendido": false
+  },
+  {
+    "id": 4,
+    "nombre": "Afnan Supremacy",
+    "categoria": "Hombre",
+    "precio": "$1,000",
+    "descripcion": "Fragancia intensa y sofisticada para hombres que dejan huella.",
+    "imagen": "imagenes/afnan-supremacy.jpeg",
+    "masVendido": true
+  }
+]
